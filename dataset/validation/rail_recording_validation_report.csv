@@ -1,0 +1,5 @@
+recording,rows,duration_seconds,approx_sample_rate_hz,duplicates,missing_sequence_numbers,missing_cells,clipped_readings
+abnormal,2246,59.81,37.53,0,0,0,2
+baseline_track,2256,59.98,37.6,0,0,0,0
+healthy,2235,59.43,37.59,0,0,0,1
+tabletop,2248,59.79,37.58,0,0,0,0
